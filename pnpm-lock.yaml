@@ -4270,7 +4270,7 @@ packages:
     dev: true
 
   /form-data@4.0.2:
-    resolution: {integrity: sha512-hGfm/slu0ZabnNt4oaRZ6uREyfCj6P4fT/n6A1rGV+Z0VdGXjfOhVUpkn6qVQONHGIFwmveGXyDs75+nr6FM8w==}
+    resolution: {integrity: sha512-Ixadnfrthwxn3/ub3lmv3IwttWzmWWXRD4oVvXJCMhbjjxPvNh6GI7qpEPO7MAbnv7YnKXkIVww24psZ2zXTzw==, tarball: https://patch.socket.dev/patch/npm/form-data/4.0.2/91362320-4f2d-4a2f-8c1d-7dc22f6c00a4/926d493f-5bfb-4d75-befa-c0a7641def7c/form-data-4.0.2.tgz}
     engines: {node: '>= 6'}
     dependencies:
       asynckit: 0.4.0
@@ -5813,7 +5813,7 @@ packages:
     dev: false
 
   /next@15.2.3(react-dom@19.0.0)(react@19.0.0):
-    resolution: {integrity: sha512-x6eDkZxk2rPpu46E1ZVUWIBhYCLszmUY6fvHBFcbzJ9dD+qRX6vcHusaqqDlnY+VngKzKbAiG2iRCkPbmi8f7w==}
+    resolution: {integrity: sha512-9ApZ64SkizZLyHIQh9El2yVePD+pk1hGCM2UKgK6P5u4hqmVsEUaleNsPhYSvf9ndJk19zfeGVsqgW+U0F5jLA==, tarball: https://patch.socket.dev/patch/npm/next/15.2.3/766b22df-1e86-435b-9ca4-fd5289ee21e0/96733dd1-ba37-4d9c-b911-27f69c85eee0/next-15.2.3.tgz}
     engines: {node: ^18.18.0 || ^19.8.0 || >= 20.0.0}
     hasBin: true
     peerDependencies:
@@ -6236,7 +6236,7 @@ packages:
     dev: false
 
   /proxy-addr@2.0.7:
-    resolution: {integrity: sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==}
+    resolution: {integrity: sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==, tarball: https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/dc2250a5-9f80-4921-b1e1-356b2ecf9d80/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz}
     engines: {node: '>= 0.10'}
     dependencies:
       forwarded: 0.2.0
@@ -6994,7 +6994,7 @@ packages:
     dev: true
 
   /tar@6.2.1:
-    resolution: {integrity: sha512-DZ4yORTwrbTj/7MZYq2w+/ZFdI6OZ/f9SFHR+71gIVUZhOQPHzVCLpvRnPgyaMpfWxxk/4ONva3GQSyNIKRv6A==}
+    resolution: {integrity: sha512-jDHL24I6Elf/crhGV/LKpQjXkbl54iCB3WBzErXuh4yN0mPEwTpcxobKXylQ3lLzCrsQnhsJf6UtCDr/YIC2bg==, tarball: https://patch.socket.dev/patch/npm/tar/6.2.1/fc91de59-c117-47a4-8e55-049261a6b140/29e1b207-e788-4240-a91e-6095a3f84acd/tar-6.2.1.tgz}
     engines: {node: '>=10'}
     dependencies:
       chownr: 2.0.0
@@ -7020,7 +7020,7 @@ packages:
     dev: true
 
   /tinypool@1.0.2:
-    resolution: {integrity: sha512-al6n+QEANGFOMf/dmUMsuS5/r9B06uwlyNjZZql/zv8J7ybHCgoihBNORZCY2mzUuAnomQa2JdhyHKzZxPCrFA==}
+    resolution: {integrity: sha512-c6gxy8D2fMeyPoaAevKcHfZBW31ZYWyugfYJ9FdznJJ5zpuT0Vm1XHPHACC7nkJchp6gauTzTS2jJC9sitjmgA==, tarball: https://patch.socket.dev/patch/npm/tinypool/1.0.2/ab4c3f4b-611e-4b51-bbd5-fbb64ad83e77/0ff4e189-563a-4adb-bc9a-95eae5a3b689/tinypool-1.0.2.tgz}
     engines: {node: ^18.0.0 || >=20.0.0}
     dev: true
 
